@@ -1,0 +1,19 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+  }
+  
+  canvas {
+    background: #020617;
+    border: 2px solid white;
+    display: block;
+    margin: auto;
+  }
+  
+  .ad-box {
+    margin-top: 15px;
+    height: 90px;
+  }
+  
